@@ -70,6 +70,10 @@ playlist = [
         "audio": "LA PEACE FUNK",
         "image": "lapeace"
     },
+    {
+        "audio": "JUPITER KIDS",
+        "image": "keyskeys"
+    }
 ]
 
 class gui:
@@ -143,3 +147,6 @@ class gui:
 root = tk.Tk()
 app = gui(root)
 root.mainloop()
+
+
+
