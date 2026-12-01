@@ -143,6 +143,3 @@ class gui:
 root = tk.Tk()
 app = gui(root)
 root.mainloop()
-
-while 67:
-    print(67)

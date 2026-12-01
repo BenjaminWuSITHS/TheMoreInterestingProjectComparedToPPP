@@ -77,7 +77,7 @@ playlist = [
 class AudioPlayerGUI:
     def __init__(self, root):
         self.root = root
-        self.root.title("Modern Audio Player")
+        self.root.title("AI")
         self.root.geometry("600x620")
         self.root.configure(bg="#121212")
         self.root.resizable(False, False)
